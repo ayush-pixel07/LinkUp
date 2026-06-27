@@ -1,0 +1,6 @@
+{
+  "name": "LinkUp",
+  "description": "An energetic, creative social connection platform featuring real-time interactions, custom visual presets, beautiful theme support, and dynamic connection badges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

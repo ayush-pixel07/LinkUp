@@ -1,0 +1,317 @@
+{
+  "users": [
+    {
+      "id": "user-1",
+      "username": "sarah_dev",
+      "fullName": "Sarah Connor",
+      "bio": "Lead System Architect & Creative Tech Dev ⚡. Designing fluid interfaces and exploring reactive design. LinkUp with me to collaborate!",
+      "avatarUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+      "coverUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800",
+      "followers": ["user-2", "user-3", "user-5", "user-6"],
+      "following": ["user-2", "user-5", "user-8"],
+      "bookmarks": ["post-4", "post-7"],
+      "createdAt": "2026-05-20T12:00:00.000Z"
+    },
+    {
+      "id": "user-2",
+      "username": "alex_explorer",
+      "fullName": "Alex Mercer",
+      "bio": "Travel Photographer & Outdoor Storyteller 🏔️. Searching for high-contrast dawn light, alpine ridges, and wild perspectives.",
+      "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150",
+      "coverUrl": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800",
+      "followers": ["user-1", "user-4", "user-7"],
+      "following": ["user-1", "user-3", "user-6"],
+      "bookmarks": [],
+      "createdAt": "2026-05-25T14:30:00.000Z"
+    },
+    {
+      "id": "user-3",
+      "username": "elena_art",
+      "fullName": "Elena Rostova",
+      "bio": "Digital Painter & 2D Illustrator 🎨. Dreaming in neon pastel palettes and retro cozy pixels. Lover of matcha lattes and indie games.",
+      "avatarUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150",
+      "coverUrl": "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?w=800",
+      "followers": ["user-2", "user-7"],
+      "following": ["user-1", "user-2", "user-5"],
+      "bookmarks": ["post-9"],
+      "createdAt": "2026-05-28T09:15:00.000Z"
+    },
+    {
+      "id": "user-4",
+      "username": "david_k",
+      "fullName": "David Kim",
+      "bio": "Artisan Coffee Roaster & Micro-Blogger ☕. Let's analyze where vectors meet roasted coffee profiles. Daily pour-over logs.",
+      "avatarUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+      "coverUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800",
+      "followers": ["user-6"],
+      "following": ["user-2", "user-5"],
+      "bookmarks": [],
+      "createdAt": "2026-06-01T11:45:00.000Z"
+    },
+    {
+      "id": "user-5",
+      "username": "zara_codes",
+      "fullName": "Zara Patel",
+      "bio": "Frontend Sorceress & UI Designer 💅. Crafting interactive WebGL shaders and CSS layouts with purple & cyan magic. Obsessed with mechanical keyboards.",
+      "avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+      "coverUrl": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800",
+      "followers": ["user-1", "user-3", "user-4", "user-8"],
+      "following": ["user-1", "user-6", "user-7"],
+      "bookmarks": ["post-2", "post-5"],
+      "createdAt": "2026-06-05T16:20:00.000Z"
+    },
+    {
+      "id": "user-6",
+      "username": "marcus_vibe",
+      "fullName": "Marcus Vance",
+      "bio": "Sound Designer & Modular Synth DJ 🎧. Crafting chill lo-fi frequencies and ambient electronic tracks to boost your focus sessions.",
+      "avatarUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150",
+      "coverUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800",
+      "followers": ["user-2", "user-5"],
+      "following": ["user-1", "user-4", "user-5"],
+      "bookmarks": [],
+      "createdAt": "2026-06-10T10:10:00.000Z"
+    },
+    {
+      "id": "user-7",
+      "username": "chloe_pixels",
+      "fullName": "Chloe Tan",
+      "bio": "Spatial Concept Architect & 3D Artist 📐. Modeling minimalist concrete houses and green brutalist micro-environments.",
+      "avatarUrl": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=150",
+      "coverUrl": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800",
+      "followers": ["user-5"],
+      "following": ["user-3", "user-5", "user-8"],
+      "bookmarks": [],
+      "createdAt": "2026-06-12T15:55:00.000Z"
+    },
+    {
+      "id": "user-8",
+      "username": "rohan_lens",
+      "fullName": "Rohan Sen",
+      "bio": "Street Photographer & Skateboarding Enthusiast 🛹. Capturing neon-soaked night alleys, rain reflections, and fleeting moments.",
+      "avatarUrl": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=150",
+      "coverUrl": "https://images.unsplash.com/photo-1511556532299-8f662fc26c06?w=800",
+      "followers": ["user-1", "user-7"],
+      "following": ["user-5", "user-7"],
+      "bookmarks": [],
+      "createdAt": "2026-06-15T08:40:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "post-1",
+      "userId:":"user-1",
+      "userId": "user-1",
+      "authorName": "Sarah Connor",
+      "authorUsername": "sarah_dev",
+      "authorAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+      "content": "Designing the new branding guidelines for LinkUp! I'm completely in love with the combination of Electric Purple and Vivid Cyan accents on deep midnight blue grids. It feels incredibly youthful, vibrant, and alive! ⚡💜 #coding #design #tech",
+      "likes": ["user-2", "user-3", "user-5"],
+      "createdAt": "2026-06-26T20:00:00.000Z"
+    },
+    {
+      "id": "post-2",
+      "userId": "user-2",
+      "authorName": "Alex Mercer",
+      "authorUsername": "alex_explorer",
+      "authorAvatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150",
+      "content": "Woke up at 4:30 AM to catch the sunrise over the mountain ridges. Complete silence, crisp air, and then the sky just erupted into peach and golden hues. Captured this majestic view! 🏔️✨ #travel #explore #nature",
+      "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800",
+      "likes": ["user-1", "user-3", "user-5", "user-8"],
+      "createdAt": "2026-06-26T18:15:00.000Z"
+    },
+    {
+      "id": "post-3",
+      "userId": "user-3",
+      "authorName": "Elena Rostova",
+      "authorUsername": "elena_art",
+      "authorAvatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150",
+      "content": "Spent the afternoon practicing visual sketches and experimenting with vibrant cyber-pastel overlays. This custom neon brush set feels amazing. What kind of vibe does this color spectrum give you guys? 🎨 #art #design #pastel",
+      "imageUrl": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=800",
+      "likes": ["user-2", "user-5", "user-7"],
+      "createdAt": "2026-06-26T15:30:00.000Z"
+    },
+    {
+      "id": "post-4",
+      "userId": "user-5",
+      "authorName": "Zara Patel",
+      "authorUsername": "zara_codes",
+      "authorAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+      "content": "My brand new workspace setup is finally complete! 💜 Neon cyan lights paired with deep electric violet wall washes. It literally looks like a sci-fi cockpit and has boosted my creative coding output tenfold. Let's build! #tech #coding #productivity",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800",
+      "likes": ["user-1", "user-3", "user-6", "user-8"],
+      "createdAt": "2026-06-26T12:10:00.000Z"
+    },
+    {
+      "id": "post-5",
+      "userId": "user-6",
+      "authorName": "Marcus Vance",
+      "authorUsername": "marcus_vibe",
+      "authorAvatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150",
+      "content": "Just dropped an ultra-focus modular synth session to loop in the background while you program. Perfect low-end frequencies to keep you in the zone. 🎧☕ #productivity #coding #coffee",
+      "imageUrl": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800",
+      "likes": ["user-1", "user-4", "user-5"],
+      "createdAt": "2026-06-25T22:45:00.000Z"
+    },
+    {
+      "id": "post-6",
+      "userId": "user-7",
+      "authorName": "Chloe Tan",
+      "authorUsername": "chloe_pixels",
+      "authorAvatar": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=150",
+      "content": "Experimenting with geometric scale in my brutalist-inspired 3D environments today. Love the raw contrast between industrial concrete slabs and tropical green ferns. 📐🌴 #art #design #minimalist",
+      "imageUrl": "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800",
+      "likes": ["user-3", "user-5", "user-8"],
+      "createdAt": "2026-06-25T17:20:00.000Z"
+    },
+    {
+      "id": "post-7",
+      "userId": "user-8",
+      "authorName": "Rohan Sen",
+      "authorUsername": "rohan_lens",
+      "authorAvatar": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=150",
+      "content": "Rainy evenings in Shibuya produce the absolute best ambient lighting reflections on the street pavements. Every puddle becomes a neon canvas. 🌧️💜💙 #travel #photography #tech",
+      "imageUrl": "https://images.unsplash.com/photo-1540959733332-eab4deceeaf7?w=800",
+      "likes": ["user-1", "user-2", "user-5"],
+      "createdAt": "2026-06-25T11:15:00.000Z"
+    },
+    {
+      "id": "post-8",
+      "userId": "user-4",
+      "authorName": "David Kim",
+      "authorUsername": "david_k",
+      "authorAvatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+      "content": "Specialty espresso tasting session this morning. Tasted some amazing natural process anaerobic beans from Ethiopia with crazy notes of blueberry jam and lilac. Brewing is pure chemistry! ☕🍇 #coffee #morning",
+      "imageUrl": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=800",
+      "likes": ["user-1", "user-6"],
+      "createdAt": "2026-06-24T09:00:00.000Z"
+    },
+    {
+      "id": "post-9",
+      "userId": "user-1",
+      "authorName": "Sarah Connor",
+      "authorUsername": "sarah_dev",
+      "authorAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+      "content": "Just read a fascinating research paper on micro-frontends and lazy-loaded reactive islands. The overhead is virtually non-existent when designed carefully. Let's build optimized systems! 💻 #coding #tech #productivity",
+      "likes": ["user-5"],
+      "createdAt": "2026-06-23T14:40:00.000Z"
+    },
+    {
+      "id": "post-10",
+      "userId": "user-2",
+      "authorName": "Alex Mercer",
+      "authorUsername": "alex_explorer",
+      "authorAvatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150",
+      "content": "Wandering through the quiet redwood forests. It's crazy how trees that are hundreds of years old make you feel so small, yet so connected to everything. Get outside today! 🌲🥾 #travel #nature #explore",
+      "imageUrl": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=800",
+      "likes": ["user-1", "user-8"],
+      "createdAt": "2026-06-22T10:15:00.000Z"
+    },
+    {
+      "id": "post-11",
+      "userId": "user-5",
+      "authorName": "Zara Patel",
+      "authorUsername": "zara_codes",
+      "authorAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+      "content": "Just pushed a brand new CSS animation library that works entirely on responsive keyframe variables. It lets you customize physics values in real-time. Super excited to share it! #coding #design",
+      "likes": ["user-1", "user-3", "user-6"],
+      "createdAt": "2026-06-21T16:05:00.000Z"
+    },
+    {
+      "id": "post-12",
+      "userId": "user-3",
+      "authorName": "Elena Rostova",
+      "authorUsername": "elena_art",
+      "authorAvatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150",
+      "content": "Morning walk inspiration. The warm sunlight piercing through the foggy streets looked like a living cinematic canvas. Sketching this immediately! 🌅🎨 #art #sunset",
+      "imageUrl": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800",
+      "likes": ["user-2", "user-7"],
+      "createdAt": "2026-06-20T08:30:00.000Z"
+    },
+    {
+      "id": "post-13",
+      "userId": "user-6",
+      "authorName": "Marcus Vance",
+      "authorUsername": "marcus_vibe",
+      "authorAvatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150",
+      "content": "Enjoying a quiet cup of espresso while reviewing some modular cables. Starting the weekend with positive vibrations! ☕🎹 #coffee #start #brew",
+      "imageUrl": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800",
+      "likes": ["user-4", "user-5"],
+      "createdAt": "2026-06-19T09:20:00.000Z"
+    },
+    {
+      "id": "post-14",
+      "userId": "user-8",
+      "authorName": "Rohan Sen",
+      "authorUsername": "rohan_lens",
+      "authorAvatar": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=150",
+      "content": "Skating along the beach pier during golden hour. The glare of the sun on the wooden planks is everything. 🛹🌅 #travel #explore #sunset",
+      "imageUrl": "https://images.unsplash.com/photo-1511556532299-8f662fc26c06?w=800",
+      "likes": ["user-1", "user-2", "user-5"],
+      "createdAt": "2026-06-18T19:50:00.000Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "comment-1",
+      "postId": "post-1",
+      "userId": "user-2",
+      "authorName": "Alex Mercer",
+      "authorUsername": "alex_explorer",
+      "authorAvatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150",
+      "content": "Completely agree with this, Sarah! The contrast is extremely eye-catching.",
+      "createdAt": "2026-06-26T20:15:00.000Z"
+    },
+    {
+      "id": "comment-2",
+      "postId": "post-1",
+      "userId": "user-5",
+      "authorName": "Zara Patel",
+      "authorUsername": "zara_codes",
+      "authorAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+      "content": "Electric Purple and Cyan are the absolute best color combos. Total neon cyber-grid vibes! 💻💜",
+      "createdAt": "2026-06-26T20:22:00.000Z"
+    },
+    {
+      "id": "comment-3",
+      "postId": "post-4",
+      "userId": "user-1",
+      "authorName": "Sarah Connor",
+      "authorUsername": "sarah_dev",
+      "authorAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+      "content": "Wow Zara, this workspace is absolute goals. Incredible ambient lighting!",
+      "createdAt": "2026-06-26T12:45:00.000Z"
+    },
+    {
+      "id": "comment-4",
+      "postId": "post-4",
+      "userId": "user-6",
+      "authorName": "Marcus Vance",
+      "authorUsername": "marcus_vibe",
+      "authorAvatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150",
+      "content": "This setup is perfect for loading some chill synthwave, Zara. Extremely creative space!",
+      "createdAt": "2026-06-26T13:00:00.000Z"
+    },
+    {
+      "id": "comment-5",
+      "postId": "post-2",
+      "userId": "user-1",
+      "authorName": "Sarah Connor",
+      "authorUsername": "sarah_dev",
+      "authorAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+      "content": "This is jaw-droppingly beautiful, Alex. Nature is the best artist.",
+      "createdAt": "2026-06-26T18:40:00.000Z"
+    },
+    {
+      "id": "comment-6",
+      "postId": "post-7",
+      "userId": "user-5",
+      "authorName": "Zara Patel",
+      "authorUsername": "zara_codes",
+      "authorAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+      "content": "Tokyo rainy nights are the ultimate visual inspiration. Those puddle gradients are gorgeous!",
+      "createdAt": "2026-06-25T12:10:00.000Z"
+    }
+  ],
+  "notifications": []
+}
